@@ -1,0 +1,15 @@
+[project]
+name = "python-kafka-common"
+version = "0.1.0"
+description = "Kafka common utilities package equivalent to LTIM_KAFKA_COMMON"
+authors = [{ name="Your Name", email="your@email.com"}]
+requires-python = ">=3.10"
+
+dependencies = [
+    "aiokafka>=0.8.1",
+    "pydantic>=2.0",
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
